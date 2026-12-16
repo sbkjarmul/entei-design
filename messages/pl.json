@@ -653,7 +653,7 @@
     "booking": {
       "meta": {
         "title": "Umów rozmowę | ENTEI",
-        "description": "Wybierz termin 15-minutowej rozmowy z Sebastianem i sprawdź, jak dostarczymy Ci min. 6 klientów w 90 dni."
+        "description": "Wybierz termin 15-minutowej rozmowy z Sebastianem i sprawdź, jak dowieziemy Twojemu studiu 30 000 zł z nowych zleceń w 90 dni."
       },
       "subtitle": "Wybierz termin 15-minutowej rozmowy. Sprawdzimy, czy dowieziemy Ci wynik i jak to zrobimy.",
       "calendarLabel": "Kalendarz rezerwacji rozmowy",
@@ -661,8 +661,8 @@
       "fallbackLink": "Otwórz rezerwację w nowej karcie."
     },
     "meta": {
-      "title": "ENTEI | Min. 6 klientów w 90 dni dla software house'u",
-      "description": "Dostarczamy software house'om minimum 6 klientów w 90 dni. Gwarantujemy wynik: w przeciwnym wypadku zwrot pieniędzy lub pracujemy za darmo."
+      "title": "ENTEI | 30 000 zł w 90 dni dla studia car detailingu",
+      "description": "Pozyskujemy klientów dla studiów car detailingu, PPF, car wrap i chip tuningu. Gwarantujemy 30 000 zł z nowych zleceń w 90 dni. W przeciwnym wypadku nie płacisz albo pracujemy za darmo."
     },
     "cta": {
       "label": "Umów rozmowę z Sebastianem",
@@ -671,10 +671,10 @@
     },
     "logoAlt": "ENTEI",
     "hero": {
-      "line1": "Dostarczymy",
-      "line2": "min. <strong>6 klientów</strong> <nowrap>w <mark>90 dni</mark></nowrap>",
-      "line3": "dla <em>software house’u.</em>",
-      "subtitle": "Gwarantujemy wynik, w przeciwnym wypadku dostajesz zwrot pieniędzy lub pracujemy za darmo.",
+      "line1": "Dowieziemy",
+      "line2": "<strong>30 000 zł</strong> <nowrap>w <mark>90 dni</mark></nowrap>",
+      "line3": "dla <em>studia <nowrap>car detailingu.</nowrap></em>",
+      "subtitle": "Gwarantujemy wynik, w przeciwnym wypadku dostajesz zwrot pieniędzy lub pracujemy za darmo.",
       "logosLabel": "Narzędzia, na których pracujemy"
     },
     "comparison": {
@@ -686,25 +686,25 @@
       },
       "us": {
         "title": "Z nami",
-        "description": "Dostajesz zapytania od ludzi, którzy znają Twoją usługę",
+        "description": "Dostajesz zapytania od właścicieli aut, którzy szukają Twojej usługi",
         "time": "3 miesiące",
         "price": "po 3000 zł"
       },
       "statementAccent": "Z ENTEI zarobisz więcej.",
-      "statementLine2": "Rozumiemy Twój biznes.",
-      "statementLine3": "Podpiszesz 6 umów w 3 miesiące.",
-      "qualityMuted": "Z nami zawsze dostajesz kontakt do kwalifikowanych osób.",
+      "statementLine2": "Rozumiemy branżę motoryzacyjną.",
+      "statementLine3": "30 000 zł z nowych zleceń w 3 miesiące.",
+      "qualityMuted": "Z nami dostajesz kontakt do klientów, którzy chcą zapłacić za jakość.",
       "qualityLine": "Otrzymujesz to, za co płacisz.",
-      "qualityBody": "W ENTEI pracujesz z profesjonalistami. Większość agencji dostarcza słabej jakości kontakty, które nie znają Twojej oferty.",
+      "qualityBody": "W ENTEI pracujesz z profesjonalistami. Większość agencji dostarcza zapytania od łowców najniższej ceny, którzy nie rozumieją, czym jest PPF czy korekta lakieru.",
       "title": "Oferujemy to, czego",
       "titleMuted": "inne agencje nie mogą.",
-      "bodyLine1": "Zyskasz przynajmniej 6 nowych projektów w 90 dni.",
-      "bodyLine2": "Nie będziemy zaśmiecać Cię niekwalifikowanymi leadami.",
+      "bodyLine1": "Zyskasz minimum 30 000 zł z nowych zleceń w 90 dni.",
+      "bodyLine2": "Nie zasypiemy Cię pytaniami o najtańsze mycie.",
       "indicators": {
         "others": {
           "value": "10%",
           "label": "Większość agencji dostarcza słabej jakości kontakty",
-          "detail": "(słaba strategia, złe praktyki performance, nie rozumieją potencjału klienta)"
+          "detail": "(słaba strategia, złe praktyki performance, nie rozumieją rynku usług premium dla aut)"
         },
         "us": {
           "value": "89%",
@@ -714,29 +714,29 @@
       },
       "methodsMuted": "Sprawdzone metody sprawiają, że zarobisz więcej.",
       "methodsLine": "Z nami sprzedajesz częściej.",
-      "methodsBody": "Klienci zyskują regularne wyniki sprzedażowe dzięki naszym metodom. Łączymy przetestowane rozwiązania graficzne z najlepszymi praktykami performance marketingu.",
+      "methodsBody": "Studia zyskują regularny kalendarz zleceń dzięki naszym metodom. Łączymy przetestowane kreacje pokazujące efekty Twojej pracy z najlepszymi praktykami performance marketingu.",
       "specialistTitle": "Performance Marketing z doświadczeniem, <accent>którego nie znajdziesz w innej agencji.</accent>",
       "specialistBody": "Obsługą Twojej kampanii będzie zajmował się Performance Marketing Specialist z doświadczeniem w Google oraz pracy z największymi markami w Polsce.",
       "specialistAlt": "Specjalista performance marketingu przy pracy nad kampanią",
       "specialistBadges": [
-        "Oprogramowanie",
-        "Aplikacje mobilne",
-        "Automatyzacje AI",
-        "Aplikacje webowe",
-        "Sklepy internetowe",
-        "Systemy CRM"
+        "Car detailing",
+        "Folie PPF",
+        "Car wrap",
+        "Chip tuning",
+        "Powłoki ceramiczne",
+        "Korekta lakieru"
       ]
     },
     "closing": {
-      "title": "Dzięki naszym sprawdzonym metodom podpiszesz więcej klientów i zapewnisz developerom <accent>regularne projekty.</accent>",
-      "titleShort": "Podpisz więcej klientów i zapewnij developerom <accent>regularne projekty.</accent>"
+      "title": "Dzięki naszym sprawdzonym metodom zapełnisz kalendarz studia i zapewnisz zespołowi <accent>regularne zlecenia.</accent>",
+      "titleShort": "Zapełnij kalendarz studia i zapewnij zespołowi <accent>regularne zlecenia.</accent>"
     },
     "faq": {
       "title": "Najczęściej zadawane pytania",
       "items": {
         "guarantee": {
           "question": "Jaką mam gwarancję, że dowieziecie wyniki?",
-          "answer": "Gwarancja jest zapisana w umowie. Jeśli w ciągu 90 dni nie dostarczymy minimum 6 klientów, zwracamy pieniądze albo pracujemy dalej bez wynagrodzenia, aż cel zostanie osiągnięty."
+          "answer": "Gwarancja jest zapisana w umowie. Jeśli w ciągu 90 dni zlecenia od klientów z naszych kampanii nie przyniosą Ci minimum 30 000 zł, nie płacisz za usługę (zwracamy wynagrodzenie) albo pracujemy dalej za darmo, aż cel zostanie osiągnięty."
         },
         "contract": {
           "question": "Jaki jest minimalny okres umowy?",
@@ -745,11 +745,15 @@
         "budget": {
           "question": "Ile miesięcznie muszę wydać na MetaAds?",
           "answer": "Budżet zależy od rynku i wartości pozyskanego klienta. Konkretną kwotę rekomendujemy po rozmowie i analizie Twojej oferty."
+        },
+        "services": {
+          "question": "Z jakimi firmami pracujecie?",
+          "answer": "Ze studiami usług motoryzacyjnych premium: car detailing, folie PPF, car wrap, chip tuning, powłoki ceramiczne i korekta lakieru. Jeśli działasz w pokrewnej niszy, sprawdzimy to na rozmowie."
         }
       }
     },
     "footer": {
-      "tagline": "Wspieramy software house’y, aby nie musiały się martwić o regularność w projektach.",
+      "tagline": "Wspieramy studia car detailingu, PPF, car wrap i chip tuningu, aby nie musiały martwić się o pełny kalendarz zleceń.",
       "studioLine1": "Design studio",
       "studioLine2": "Revolutionize your brand",
       "studioLine3": "Modern visual identities.",
