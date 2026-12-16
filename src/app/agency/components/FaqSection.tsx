@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 
 import FaqList, { type FaqItem } from "./FaqList";
 
-const FAQ_IDS = ["guarantee", "contract", "budget"] as const;
+const FAQ_IDS = ["guarantee", "services", "contract", "budget"] as const;
 
 export default async function FaqSection() {
   const t = await getTranslations("agency.faq");

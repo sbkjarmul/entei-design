@@ -653,7 +653,7 @@
     "booking": {
       "meta": {
         "title": "Book a call | ENTEI",
-        "description": "Pick a slot for a 15-minute call with Sebastian and see how we deliver at least 6 clients in 90 days."
+        "description": "Pick a slot for a 15-minute call with Sebastian and see how we bring your studio PLN 30,000 in new jobs within 90 days."
       },
       "subtitle": "Pick a slot for a 15-minute call. We will check whether we can deliver the result and how.",
       "calendarLabel": "Booking calendar",
@@ -661,8 +661,8 @@
       "fallbackLink": "Open the booking page in a new tab."
     },
     "meta": {
-      "title": "ENTEI | At least 6 clients in 90 days for software houses",
-      "description": "We deliver at least 6 clients in 90 days to software houses. Results guaranteed: otherwise you get your money back or we work for free."
+      "title": "ENTEI | PLN 30,000 in 90 days for car detailing studios",
+      "description": "We win clients for car detailing, PPF, car wrap and chip tuning studios. PLN 30,000 in new jobs within 90 days, guaranteed. Otherwise you don’t pay or we work for free."
     },
     "cta": {
       "label": "Book a call with Sebastian",
@@ -671,9 +671,9 @@
     },
     "logoAlt": "ENTEI",
     "hero": {
-      "line1": "We deliver",
-      "line2": "at least <strong>6 clients</strong> <nowrap>in <mark>90 days</mark></nowrap>",
-      "line3": "for <em>software houses.</em>",
+      "line1": "We bring",
+      "line2": "<strong>PLN 30,000</strong> <nowrap>in <mark>90 days</mark></nowrap>",
+      "line3": "to <em>car detailing studios.</em>",
       "subtitle": "Results guaranteed. Otherwise you get your money back or we work for free.",
       "logosLabel": "Tools we work with"
     },
@@ -686,25 +686,25 @@
       },
       "us": {
         "title": "With us",
-        "description": "You get enquiries from people who already know your service",
+        "description": "You get enquiries from car owners looking for your service",
         "time": "3 months",
         "price": "at PLN 3,000 a month"
       },
       "statementAccent": "With ENTEI you earn more.",
-      "statementLine2": "We understand your business.",
-      "statementLine3": "You sign 6 contracts in 3 months.",
-      "qualityMuted": "With us you always get in touch with qualified people.",
+      "statementLine2": "We understand the automotive industry.",
+      "statementLine3": "PLN 30,000 in new jobs in 3 months.",
+      "qualityMuted": "With us you reach clients who are ready to pay for quality.",
       "qualityLine": "You get what you pay for.",
-      "qualityBody": "At ENTEI you work with professionals. Most agencies deliver low-quality contacts who don’t know your offer.",
+      "qualityBody": "At ENTEI you work with professionals. Most agencies deliver bargain hunters who don’t know what PPF or paint correction is.",
       "title": "We offer what",
       "titleMuted": "other agencies can’t.",
-      "bodyLine1": "You gain at least 6 new projects in 90 days.",
-      "bodyLine2": "We won’t flood you with unqualified leads.",
+      "bodyLine1": "You gain at least PLN 30,000 in new jobs within 90 days.",
+      "bodyLine2": "We won’t flood you with requests for the cheapest wash.",
       "indicators": {
         "others": {
           "value": "10%",
           "label": "Most agencies deliver low-quality contacts",
-          "detail": "(weak strategy, poor performance practices, no grasp of the client’s potential)"
+          "detail": "(weak strategy, poor performance practices, no grasp of the premium car care market)"
         },
         "us": {
           "value": "89%",
@@ -714,29 +714,29 @@
       },
       "methodsMuted": "Proven methods make you earn more.",
       "methodsLine": "With us you sell more often.",
-      "methodsBody": "Clients get steady sales results thanks to our methods. We combine tested creative solutions with performance marketing best practices.",
+      "methodsBody": "Studios get a steady booking calendar thanks to our methods. We combine tested creatives that show off your work with performance marketing best practices.",
       "specialistTitle": "Performance marketing experience <accent>you won’t find at another agency.</accent>",
       "specialistBody": "Your campaign is run by a Performance Marketing Specialist with experience at Google and with the largest brands in Poland.",
       "specialistAlt": "Performance marketing specialist working on a campaign",
       "specialistBadges": [
-        "Software",
-        "Mobile apps",
-        "AI automation",
-        "Web apps",
-        "Online stores",
-        "CRM systems"
+        "Car detailing",
+        "PPF films",
+        "Car wrap",
+        "Chip tuning",
+        "Ceramic coatings",
+        "Paint correction"
       ]
     },
     "closing": {
-      "title": "With our proven methods you sign more clients and keep your developers on <accent>steady projects.</accent>",
-      "titleShort": "Sign more clients and keep your developers on <accent>steady projects.</accent>"
+      "title": "With our proven methods you fill your studio’s calendar and keep your team on <accent>steady jobs.</accent>",
+      "titleShort": "Fill your studio’s calendar and keep your team on <accent>steady jobs.</accent>"
     },
     "faq": {
       "title": "Frequently asked questions",
       "items": {
         "guarantee": {
           "question": "What guarantee do I have that you will deliver results?",
-          "answer": "The guarantee is written into the contract. If we don’t deliver at least 6 clients within 90 days, we refund you or keep working without pay until the goal is met."
+          "answer": "The guarantee is written into the contract. If within 90 days the jobs from clients our campaigns bring you add up to less than PLN 30,000, you don’t pay for the service (we refund the fee) or we keep working for free until the goal is met."
         },
         "contract": {
           "question": "What is the minimum contract length?",
@@ -745,11 +745,15 @@
         "budget": {
           "question": "How much do I need to spend on Meta Ads per month?",
           "answer": "The budget depends on your market and the value of a client. We recommend a specific amount after the call and a review of your offer."
+        },
+        "services": {
+          "question": "What kind of businesses do you work with?",
+          "answer": "Premium automotive service studios: car detailing, PPF, car wraps, chip tuning, ceramic coatings and paint correction. If you work in a related niche, we’ll check it on the call."
         }
       }
     },
     "footer": {
-      "tagline": "We help software houses stop worrying about a steady project pipeline.",
+      "tagline": "We help car detailing, PPF, car wrap and chip tuning studios stop worrying about a full booking calendar.",
       "studioLine1": "Design studio",
       "studioLine2": "Revolutionize your brand",
       "studioLine3": "Modern visual identities.",
